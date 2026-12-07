@@ -1,6 +1,6 @@
 {
   "name": "korean-parcel-tracking",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "택배사와 운송장번호로 배송 상태를 조회하는 Node.js 라이브러리 | Track Korean parcels by carrier and tracking number.",
   "keywords": [
     "korean",
